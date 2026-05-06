@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "kategori": "ceza",
+    "baslik": "Yargıtay 1. CD - Kasten Yaralama",
+    "ozet": "Haksız tahrik indirimi uygulanması gerektiğine dair karar.",
+    "metin": "Sanığın eylemini haksız tahrik altında gerçekleştirdiği anlaşıldığından...",
+    "kaynak": "Yargıtay 1. Ceza Dairesi E: 2021/100 K: 2021/200"
+  },
+  {
+    "id": "2",
+    "kategori": "hukuk",
+    "baslik": "Yargıtay 2. HD - İş Kazası Tazminat",
+    "ozet": "Kusur oranlarının belirlenmesi ve maddi tazminat.",
+    "metin": "Bilirkişi raporunda belirtilen kusur oranları dikkate alınarak maddi tazminatın hesaplanması...",
+    "kaynak": "Yargıtay 2. Hukuk Dairesi E: 2020/50 K: 2020/150"
+  }
+]
