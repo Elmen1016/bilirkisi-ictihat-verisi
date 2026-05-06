@@ -1,18 +1,42 @@
 [
   {
     "id": "1",
-    "kategori": "ceza",
-    "baslik": "Yargıtay 1. CD - Kasten Yaralama",
-    "ozet": "Haksız tahrik indirimi uygulanması gerektiğine dair karar.",
-    "metin": "Sanığın eylemini haksız tahrik altında gerçekleştirdiği anlaşıldığından...",
-    "kaynak": "Yargıtay 1. Ceza Dairesi E: 2021/100 K: 2021/200"
+    "kategori": "hukuk",
+    "baslik": "Yargıtay 9. HD - Fazla Mesai Ücretinin İspatı",
+    "ozet": "İmzalı bordrolar ve tanık beyanları ışığında fazla çalışma süresinin hesaplanması ve hakkaniyet indirimi.",
+    "metin": "Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Birbiriyle uyumlu tanık beyanlarına göre haftalık 15 saat fazla mesai yapıldığı anlaşıldığından, bilirkişi tarafından hesaplanan tutar üzerinden %30 hakkaniyet indirimi yapılarak hüküm kurulması isabetlidir.",
+    "kaynak": "Yargıtay 9. Hukuk Dairesi E: 2021/4500 K: 2021/8700"
   },
   {
     "id": "2",
     "kategori": "hukuk",
-    "baslik": "Yargıtay 2. HD - İş Kazası Tazminat",
-    "ozet": "Kusur oranlarının belirlenmesi ve maddi tazminat.",
-    "metin": "Bilirkişi raporunda belirtilen kusur oranları dikkate alınarak maddi tazminatın hesaplanması...",
-    "kaynak": "Yargıtay 2. Hukuk Dairesi E: 2020/50 K: 2020/150"
+    "baslik": "Yargıtay 3. HD - İhtiyaç Nedeniyle Kiralananın Tahliyesi",
+    "ozet": "Kiralayanın gereksinimi nedeniyle açılan tahliye davasında 'samimiyet ve zorunluluk' koşulu.",
+    "metin": "İhtiyaç iddiasına dayalı tahliye davalarında ihtiyacın gerçek, samimi ve zorunlu olması gerekir. Davacının aynı bölgede boş durumda başka bir taşınmazının bulunması, ihtiyacın samimi olmadığını gösterir. Bu nedenle, bilirkişi raporu ve mahallinde yapılan keşif tutanakları dikkate alınarak davanın reddine karar verilmesi hukuka uygundur.",
+    "kaynak": "Yargıtay 3. Hukuk Dairesi E: 2022/1120 K: 2022/3450"
+  },
+  {
+    "id": "3",
+    "kategori": "hukuk",
+    "baslik": "Yargıtay 11. HD - Ticari Satım ve Faturaya İtiraz Süresi",
+    "ozet": "Tacirler arası ticari ilişkide faturaya 8 günlük itiraz süresinin aşılması ve ticari defterlerin delil niteliği.",
+    "metin": "Türk Ticaret Kanunu'nun 21. maddesi uyarınca, faturayı alan tacir sekiz gün içinde itiraz etmezse içeriğini kabul etmiş sayılır. Tarafların ticari defterleri üzerinde yapılan bilirkişi incelemesinde, faturanın davalının defterlerine kaydedildiği tespit edildiğinden, davacının alacak talebinin kabulü isabetlidir.",
+    "kaynak": "Yargıtay 11. Hukuk Dairesi E: 2020/560 K: 2020/1890"
+  },
+  {
+    "id": "4",
+    "kategori": "hukuk",
+    "baslik": "Yargıtay 13. HD - Ayıplı Araç Satışı ve Seçimlik Haklar",
+    "ozet": "Tüketicinin sıfır veya ikinci el araç alımında gizli ayıp nedeniyle sözleşmeden dönme hakkı.",
+    "metin": "Satılan malın ayıplı olduğunun anlaşılması halinde tüketici, bedel iadesini de içeren sözleşmeden dönme hakkını kullanabilir. Makine mühendisi bilirkişi tarafından düzenlenen raporda, araçtaki boya kalınlığının fabrika standartlarının üzerinde olduğu ve bu durumun 'gizli ayıp' niteliği taşıdığı belirlendiğinden, tüketicinin bedel iadesi talebinin kabulü gerekir.",
+    "kaynak": "Yargıtay 13. Hukuk Dairesi E: 2019/3300 K: 2019/8120"
+  },
+  {
+    "id": "5",
+    "kategori": "ceza",
+    "baslik": "Yargıtay 15. CD - Bilişim Sistemleri Vasıtasıyla Dolandırıcılık",
+    "ozet": "İnternet üzerinden sahte ilan verilerek mağdurdan haksız menfaat temin edilmesi.",
+    "metin": "Sanığın, bilişim sistemlerini araç olarak kullanmak suretiyle internet sitesine sahte araç kiralama ilanı koyduğu, müştekinin bu ilana inanarak sanığın hesabına kaparo gönderdiği olayda; eylemin TCK'nın 158/1-f maddesinde düzenlenen bilişim sistemlerinin kullanılması suretiyle nitelikli dolandırıcılık suçunu oluşturduğu gözetilmelidir.",
+    "kaynak": "Yargıtay 15. Ceza Dairesi E: 2021/105 K: 2021/990"
   }
 ]
